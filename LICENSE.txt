@@ -1,0 +1,1 @@
+This project source code is provided to the user for personal and educational use. Third-party libraries and Bootstrap assets remain subject to their respective licenses. No ThemeWagon demo images or proprietary template source files are included.
